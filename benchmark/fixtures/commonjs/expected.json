@@ -1,0 +1,21 @@
+{
+  "description": "CommonJS: require, destructured require, module.exports object/function, exports.x, require inside a function. `module.exports = function` is identified as symbol `default`.",
+  "moduleEdges": [
+    ["lib/db.js", "lib/config.js"],
+    ["lib/users.js", "lib/db.js"],
+    ["lib/users.js", "lib/log.js"],
+    ["index.js", "lib/users.js"],
+    ["index.js", "lib/helper.js"]
+  ],
+  "callEdges": [
+    ["lib/db.js#connect", "lib/db.js#query"],
+    ["lib/db.js#query", "lib/db.js#connect"],
+    ["lib/users.js#findUser", "lib/log.js#default"],
+    ["lib/users.js#findUser", "lib/db.js#query"],
+    ["lib/users.js#listUsers", "lib/db.js#connect"],
+    ["lib/users.js#listUsers", "lib/users.js#findUser"],
+    ["index.js#main", "lib/users.js#listUsers"],
+    ["index.js#main", "lib/helper.js#pretty"]
+  ],
+  "cycles": [{ "level": "call", "nodes": ["lib/db.js#connect", "lib/db.js#query"] }]
+}

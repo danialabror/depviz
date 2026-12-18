@@ -1,0 +1,26 @@
+{
+  "description": "React (TSX + JSX): components rendered via JSX, hooks, memo(), default exports, React.lazy + dynamic import.",
+  "moduleEdges": [
+    ["src/components/Counter.tsx", "src/hooks/useCounter.ts"],
+    ["src/components/Counter.tsx", "src/components/Button.tsx"],
+    ["src/components/Counter.tsx", "src/utils/format.ts"],
+    ["src/components/List.jsx", "src/utils/format.ts"],
+    ["src/pages/Settings.tsx", "src/components/Button.tsx"],
+    ["src/App.tsx", "src/components/Counter.tsx"],
+    ["src/App.tsx", "src/components/List.jsx"],
+    ["src/App.tsx", "src/pages/Settings.tsx"]
+  ],
+  "callEdges": [
+    ["src/components/Counter.tsx#Counter", "src/hooks/useCounter.ts#useCounter"],
+    ["src/components/Counter.tsx#Counter", "src/components/Button.tsx#Button"],
+    ["src/components/Counter.tsx#Counter", "src/utils/format.ts#formatCount"],
+    ["src/components/List.jsx#List", "src/components/List.jsx#ListItem"],
+    ["src/components/List.jsx#List", "src/utils/format.ts#pluralize"],
+    ["src/pages/Settings.tsx#SettingsPage", "src/components/Button.tsx#Button"],
+    ["src/pages/Settings.tsx#SettingsPage", "src/pages/Settings.tsx#save"],
+    ["src/App.tsx#App", "src/components/Counter.tsx#Counter"],
+    ["src/App.tsx#App", "src/components/List.jsx#List"],
+    ["src/App.tsx#App", "src/pages/Settings.tsx#SettingsPage"]
+  ],
+  "cycles": []
+}

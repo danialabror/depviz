@@ -1,0 +1,14 @@
+# Usage:
+#   PROJECT_DIR=/path/to/your/project docker compose up --build
+#   then open http://localhost:4173
+# Without PROJECT_DIR the bundled sample project is mounted.
+services:
+  depviz:
+    build: .
+    image: depviz:1.0.0
+    container_name: depviz
+    ports:
+      - "127.0.0.1:4173:4173"   # only reachable from this computer
+    volumes:
+      - ${PROJECT_DIR:-./sample-project}:/workspace/project:ro
+    restart: unless-stopped

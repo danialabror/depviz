@@ -1,0 +1,18 @@
+{
+  "layers": [
+    { "name": "domain", "pattern": "src/domain/**" },
+    { "name": "application", "pattern": "src/application/**" },
+    { "name": "infrastructure", "pattern": "src/infrastructure/**" },
+    { "name": "presentation", "pattern": "src/presentation/**" },
+    { "name": "shared", "pattern": "src/shared/**" }
+  ],
+  "rules": [
+    { "name": "Domain harus murni (tidak bergantung ke lapisan luar)", "from": "domain", "allow": ["shared"] },
+    { "name": "Application hanya boleh bergantung pada domain & shared", "from": "application", "allow": ["domain", "shared"] },
+    { "name": "Presentation tidak boleh mengakses infrastructure", "from": "presentation", "disallow": ["infrastructure"] },
+    { "name": "Infrastructure tidak boleh mengakses presentation", "from": "infrastructure", "disallow": ["presentation"] },
+    { "name": "Shared harus independen", "from": "shared", "allow": [] },
+    { "type": "no-circular", "minSeverity": "medium" },
+    { "type": "max-dependencies", "max": 10, "severity": "warning" }
+  ]
+}

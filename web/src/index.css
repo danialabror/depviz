@@ -1,0 +1,114 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: ui-monospace, 'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace;
+
+  --color-bg: var(--bg);
+  --color-panel: var(--panel);
+  --color-panel-2: var(--panel-2);
+  --color-line: var(--line);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-ink-3: var(--ink-3);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-accent-ink: var(--accent-ink);
+}
+
+:root {
+  --bg: #f4f5f2;
+  --panel: #ffffff;
+  --panel-2: #f8f8f6;
+  --line: #e2e3de;
+  --ink: #1c1f1d;
+  --ink-2: #4b524e;
+  --ink-3: #848b86;
+  --accent: #0f766e;
+  --accent-soft: #e0f2ef;
+  --accent-ink: #ffffff;
+  --graph-edge: #b9beb9;
+  --graph-node-border: #ffffff;
+  --graph-label: #2b302d;
+  --graph-group: #0f766e;
+  --graph-group-border: #cfd8d4;
+  color-scheme: light;
+}
+
+.dark {
+  --bg: #111413;
+  --panel: #191d1b;
+  --panel-2: #1f2421;
+  --line: #2c332f;
+  --ink: #e8ece9;
+  --ink-2: #b3bbb6;
+  --ink-3: #7c857f;
+  --accent: #2dd4bf;
+  --accent-soft: #11332f;
+  --accent-ink: #062320;
+  --graph-edge: #4a534e;
+  --graph-node-border: #191d1b;
+  --graph-label: #dfe5e1;
+  --graph-group: #2dd4bf;
+  --graph-group-border: #34403a;
+  color-scheme: dark;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--accent-soft);
+}
+
+.scroll-thin {
+  scrollbar-width: thin;
+  scrollbar-color: var(--line) transparent;
+}
+
+/* highlight.js tokens tuned to both themes */
+.code-view .hljs-keyword,
+.code-view .hljs-built_in { color: #a626a4; }
+.code-view .hljs-string,
+.code-view .hljs-template-string { color: #3b8a3e; }
+.code-view .hljs-number,
+.code-view .hljs-literal { color: #b76b01; }
+.code-view .hljs-comment { color: var(--ink-3); font-style: italic; }
+.code-view .hljs-title,
+.code-view .hljs-title.function_ { color: #2f6fd1; }
+.code-view .hljs-title.class_,
+.code-view .hljs-type { color: #b0560f; }
+.code-view .hljs-attr,
+.code-view .hljs-property { color: #0f766e; }
+.code-view .hljs-tag,
+.code-view .hljs-name { color: #c2410c; }
+.dark .code-view .hljs-keyword,
+.dark .code-view .hljs-built_in { color: #d19af0; }
+.dark .code-view .hljs-string,
+.dark .code-view .hljs-template-string { color: #9fd38f; }
+.dark .code-view .hljs-number,
+.dark .code-view .hljs-literal { color: #f0b46b; }
+.dark .code-view .hljs-title,
+.dark .code-view .hljs-title.function_ { color: #79b4ff; }
+.dark .code-view .hljs-title.class_,
+.dark .code-view .hljs-type { color: #f5a96b; }
+.dark .code-view .hljs-attr,
+.dark .code-view .hljs-property { color: #5eead4; }
+.dark .code-view .hljs-tag,
+.dark .code-view .hljs-name { color: #fb923c; }
+
+[cmdk-item][data-selected='true'] {
+  background: var(--accent-soft);
+}

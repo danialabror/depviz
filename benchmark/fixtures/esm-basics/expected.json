@@ -1,0 +1,34 @@
+{
+  "description": "ESM + TypeScript: named/default/namespace imports, barrel re-exports, export * as, tsconfig path alias, inheritance, static methods, dynamic import, type-only import.",
+  "moduleEdges": [
+    ["src/math/stats.ts", "src/math/arith.ts"],
+    ["src/math/index.ts", "src/math/arith.ts"],
+    ["src/math/index.ts", "src/math/stats.ts"],
+    ["src/models/circle.ts", "src/models/shape.ts"],
+    ["src/models/circle.ts", "src/math/index.ts"],
+    ["src/app.ts", "src/math/arith.ts"],
+    ["src/app.ts", "src/math/index.ts"],
+    ["src/app.ts", "src/models/circle.ts"],
+    ["src/app.ts", "src/models/shape.ts"]
+  ],
+  "callEdges": [
+    ["src/math/arith.ts#mul", "src/math/arith.ts#add"],
+    ["src/math/arith.ts#square", "src/math/arith.ts#mul"],
+    ["src/math/stats.ts#mean", "src/math/arith.ts#add"],
+    ["src/math/stats.ts#variance", "src/math/stats.ts#mean"],
+    ["src/models/shape.ts#Shape.describe", "src/models/shape.ts#Shape.area"],
+    ["src/models/circle.ts#Circle", "src/models/shape.ts#Shape"],
+    ["src/models/circle.ts#Circle.area", "src/math/arith.ts#mul"],
+    ["src/models/circle.ts#Circle.unit", "src/models/circle.ts#Circle"],
+    ["src/app.ts#report", "src/models/circle.ts#Circle.unit"],
+    ["src/app.ts#report", "src/math/arith.ts#add"],
+    ["src/app.ts#report", "src/math/arith.ts#square"],
+    ["src/app.ts#report", "src/math/stats.ts#mean"],
+    ["src/app.ts#report", "src/models/shape.ts#Shape.describe"],
+    ["src/app.ts#report", "src/math/arith.ts#mul"],
+    ["src/app.ts#lazyArea", "src/models/circle.ts#Circle"],
+    ["src/app.ts#lazyArea", "src/models/circle.ts#Circle.area"],
+    ["src/app.ts#describeAll", "src/models/shape.ts#Shape.describe"]
+  ],
+  "cycles": []
+}

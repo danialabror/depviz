@@ -1,0 +1,68 @@
+Repositori      : umami (1505 berkas, 2524 fungsi/kelas)
+Seed            : 2026
+Berkas sampel   : 60 dari 1505
+Sisi modul      : 207
+Sisi fungsi     : 285
+Lembar kerja    : final-project-app/benchmark/real/umami-worksheet.csv
+
+Daftar berkas sampel:
+  1. src/app/(main)/settings/preferences/ThemeSetting.tsx
+  2. src/components/hooks/useReducedMotion.test.tsx
+  3. src/app/(main)/websites/[websiteId]/replays/ReplaysDataTable.tsx
+  4. src/components/input/SegmentFilters.tsx
+  5. src/components/hooks/queries/useAnalyticsQuery.test.ts
+  6. src/app/(main)/websites/[websiteId]/cohorts/CohortsPage.tsx
+  7. src/app/api/teams/join/contract.generated.ts
+  8. src/app/api/websites/[websiteId]/errors/stats/contract.ts
+  9. src/app/(main)/websites/[websiteId]/(reports)/heatmaps/HeatmapsPage.tsx
+  10. src/components/hooks/queries/usePropertyEventParams.test.ts
+  11. packages/api-client/src/generated/types.ts
+  12. src/queries/sql/events/getEventDataNumericStats.ts
+  13. src/app/(main)/links/LinkEditButton.tsx
+  14. src/app/(main)/settings/preferences/LanguageSetting.tsx
+  15. src/queries/sql/funnels/getFunnel.test.ts
+  16. src/app/(main)/links/.__pr_check.tsx
+  17. src/lib/entity.test.ts
+  18. src/app/api/websites/[websiteId]/event-data/route.ts
+  19. src/app/(main)/teams/TeamsJoinButton.tsx
+  20. src/app/api/boards/[boardId]/contract.generated.ts
+  21. src/app/api/websites/[websiteId]/event-data-pivot/numeric-series/contract.generated.ts
+  22. src/openapi/contracts.ts
+  23. src/lib/get-base-url.ts
+  24. src/queries/sql/events/getEventDataUsage.ts
+  25. src/app/(main)/admin/AdminLayout.tsx
+  26. src/lib/data.ts
+  27. src/components/hooks/queries/useWebsiteCohortsQuery.ts
+  28. src/components/input/ThemeModeSelector.tsx
+  29. src/app/(main)/admin/users/UserDeleteForm.tsx
+  30. src/app/api/me/api-keys/[keyId]/route.ts
+  31. src/app/(main)/websites/[websiteId]/(reports)/breakdown/FieldSelectForm.tsx
+  32. src/components/metrics/ListTable.tsx
+  33. src/app/api/websites/[websiteId]/session-data/array-series/route.ts
+  34. src/app/(main)/websites/[websiteId]/cohorts/CohortEditForm.tsx
+  35. src/app/(main)/websites/[websiteId]/events/EventsTable.tsx
+  36. src/app/(main)/websites/[websiteId]/segments/SegmentEditButton.tsx
+  37. src/lib/analytics-query.test.ts
+  38. src/app/(main)/websites/[websiteId]/(reports)/heatmaps/Heatmap.tsx
+  39. src/app/(main)/websites/[websiteId]/(reports)/funnels/FunnelAddButton.tsx
+  40. src/components/hooks/queries/usePropertyValuesQuery.ts
+  41. src/queries/prisma/segment.ts
+  42. src/components/svg/Download.tsx
+  43. src/app/api/websites/[websiteId]/reset/route.ts
+  44. tests/api/revenue.spec.ts
+  45. src/app/api/heartbeat/contract.generated.ts
+  46. src/lib/ip.ts
+  47. src/app/(main)/websites/[websiteId]/replays/ReplayModal.tsx
+  48. src/app/(compat)/compat/api/reports/[reportId]/route.ts
+  49. src/app/(main)/settings/preferences/PreferenceSettings.tsx
+  50. src/app/(main)/websites/[websiteId]/annotations/AnnotationsModal.tsx
+  51. src/lib/replay.test.ts
+  52. src/app/api/websites/[websiteId]/events/stats/contract.generated.ts
+  53. scripts/seed/index.ts
+  54. src/app/(main)/dashboard/DashboardViewPage.tsx
+  55. vitest.config.ts
+  56. src/app/share/[slug]/[[...path]]/page.tsx
+  57. src/components/svg/Funnel.tsx
+  58. src/queries/sql/getChannelExpandedMetrics.ts
+  59. src/app/(main)/websites/[websiteId]/(reports)/utm/UTM.tsx
+  60. src/components/property-data/PropertyFilterRecord.tsx

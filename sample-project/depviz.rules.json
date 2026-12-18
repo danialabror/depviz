@@ -1,0 +1,17 @@
+{
+  "layers": [
+    { "name": "components", "pattern": "src/components/**" },
+    { "name": "routes", "pattern": "src/routes/**" },
+    { "name": "services", "pattern": "src/services/**" },
+    { "name": "repositories", "pattern": "src/repositories/**" },
+    { "name": "utils", "pattern": "src/utils/**" },
+    { "name": "models", "pattern": "src/models/**" }
+  ],
+  "rules": [
+    { "name": "Utils harus independen", "from": "utils", "disallow": ["services", "repositories", "routes", "components"] },
+    { "name": "Komponen UI tidak mengakses repository langsung", "from": "components", "disallow": ["repositories"] },
+    { "name": "Repository hanya bergantung pada model & utils", "from": "repositories", "allow": ["models", "utils", "src/config/**"] },
+    { "type": "no-circular", "minSeverity": "medium" },
+    { "type": "max-dependencies", "max": 6, "severity": "warning" }
+  ]
+}

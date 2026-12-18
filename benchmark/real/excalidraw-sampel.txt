@@ -1,0 +1,46 @@
+Repositori      : excalidraw (723 berkas, 3393 fungsi/kelas)
+Seed            : 2026
+Berkas sampel   : 38 dari 723
+Sisi modul      : 205
+Sisi fungsi     : 536
+Lembar kerja    : final-project-app/benchmark/real/excalidraw-worksheet.csv
+
+Daftar berkas sampel:
+  1. packages/excalidraw/components/CommandPalette/types.ts
+  2. packages/math/tests/pca.test.ts
+  3. packages/excalidraw/components/TTDDialog/Chat/TTDChatPanel.tsx
+  4. packages/excalidraw/components/dropdownMenu/DropdownMenuContent.tsx
+  5. packages/excalidraw/data/blob.ts
+  6. packages/excalidraw/actions/actionToggleWrap.ts
+  7. examples/with-nextjs/src/app/layout.tsx
+  8. packages/excalidraw/hooks/useStableCallback.ts
+  9. packages/excalidraw/components/PenModeButton.tsx
+  10. excalidraw-app/index.tsx
+  11. packages/excalidraw/hooks/useStable.ts
+  12. packages/common/src/random.ts
+  13. packages/element/src/arrows/focus.ts
+  14. packages/element/src/delta.ts
+  15. packages/excalidraw/subset/subset-shared.chunk.ts
+  16. packages/excalidraw/actions/actionToggleStats.tsx
+  17. packages/excalidraw/components/live-collaboration/LiveCollaborationTrigger.tsx
+  18. packages/excalidraw/components/TTDDialog/TTDContext.tsx
+  19. packages/math/src/rectangle.ts
+  20. packages/excalidraw/components/dropdownMenu/DropdownMenuItemCustom.tsx
+  21. packages/excalidraw/tests/helpers/constants.ts
+  22. packages/math/src/pca.ts
+  23. packages/excalidraw/components/JSONExportDialog.tsx
+  24. packages/excalidraw/components/Tooltip.tsx
+  25. packages/excalidraw/actions/actionDeleteSelected.tsx
+  26. packages/excalidraw/components/Stats/MultiPosition.tsx
+  27. packages/excalidraw/fonts/index.ts
+  28. packages/excalidraw/components/RadioGroup.tsx
+  29. excalidraw-app/data/index.ts
+  30. packages/element/tests/textWrapping.test.ts
+  31. packages/excalidraw/appState.ts
+  32. packages/element/tests/embeddable.test.ts
+  33. excalidraw-app/tests/collab.test.tsx
+  34. packages/excalidraw/tests/flip.test.tsx
+  35. packages/common/src/keys.ts
+  36. packages/excalidraw/components/main-menu/DefaultItems.tsx
+  37. packages/excalidraw/actions/actionNavigate.tsx
+  38. packages/element/src/shape.ts

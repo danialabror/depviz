@@ -1,0 +1,8 @@
+{
+  "name": "klinik-sehat",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Contoh proyek Clean Architecture (booking janji temu klinik) untuk demo DepViz",
+  "type": "module",
+  "scripts": { "start": "tsx src/main.ts" }
+}

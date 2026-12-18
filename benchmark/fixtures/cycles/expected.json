@@ -1,0 +1,31 @@
+{
+  "description": "Circular dependencies: runtime 2-module cycle in one folder, runtime 3-module cycle across folders, type-only cycle, direct recursion, mutual recursion.",
+  "moduleEdges": [
+    ["src/a/alpha.ts", "src/a/beta.ts"],
+    ["src/a/beta.ts", "src/a/alpha.ts"],
+    ["src/x/one.ts", "src/y/two.ts"],
+    ["src/y/two.ts", "src/z/three.ts"],
+    ["src/z/three.ts", "src/x/one.ts"],
+    ["src/types/user.ts", "src/types/role.ts"],
+    ["src/types/role.ts", "src/types/user.ts"]
+  ],
+  "callEdges": [
+    ["src/a/alpha.ts#alpha", "src/a/beta.ts#beta"],
+    ["src/a/beta.ts#beta", "src/a/alpha.ts#alpha"],
+    ["src/x/one.ts#ping", "src/y/two.ts#pong"],
+    ["src/y/two.ts#pong", "src/z/three.ts#pang"],
+    ["src/z/three.ts#pang", "src/x/one.ts#ping"],
+    ["src/math/fact.ts#factorial", "src/math/fact.ts#factorial"],
+    ["src/math/fact.ts#isEven", "src/math/fact.ts#isOdd"],
+    ["src/math/fact.ts#isOdd", "src/math/fact.ts#isEven"]
+  ],
+  "cycles": [
+    { "level": "module", "nodes": ["src/a/alpha.ts", "src/a/beta.ts"], "severity": "medium" },
+    { "level": "module", "nodes": ["src/x/one.ts", "src/y/two.ts", "src/z/three.ts"], "severity": "high" },
+    { "level": "module", "nodes": ["src/types/role.ts", "src/types/user.ts"], "severity": "low" },
+    { "level": "call", "nodes": ["src/a/alpha.ts#alpha", "src/a/beta.ts#beta"] },
+    { "level": "call", "nodes": ["src/x/one.ts#ping", "src/y/two.ts#pong", "src/z/three.ts#pang"] },
+    { "level": "call", "nodes": ["src/math/fact.ts#factorial"] },
+    { "level": "call", "nodes": ["src/math/fact.ts#isEven", "src/math/fact.ts#isOdd"] }
+  ]
+}

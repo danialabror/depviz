@@ -1,0 +1,7 @@
+# Tambahan khusus pengujian fungsional (BB-21 dan BB-22):
+#   docker compose -f docker-compose.yml -f docker-compose.uji.yml up -d --build
+services:
+  depviz:
+    volumes:
+      - ./benchmark/big-50000:/workspace/big-50000:ro
+      - ${HOME}/Work/ta-repos:/workspace/ta-repos:ro
